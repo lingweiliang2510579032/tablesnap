@@ -90,6 +90,8 @@
       .price-val { font-size: 30px; font-weight: 800; color: #34d399; margin: 0; }
       .price-val span { font-size: 13px; font-weight: 500; color: var(--muted); }
       .price-list { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+      .price-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px; }
+      .price-actions .btn { padding: 9px 14px; font-size: 13px; flex: 1; text-align: center; }
       .feedback-box {
         margin-top: 44px;
         background: rgba(17, 24, 39, 0.88);
@@ -145,11 +147,23 @@
           Auto-detects HTML tables (with colspan/rowspan) and repeating card lists. Clean, deduplicate, and export locally with zero cloud uploads.
         </p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="#features" data-en="Explore Features" data-zh="查看核心功能">
-            Explore Features
+          <a
+            class="btn btn-primary"
+            href="https://microsoftedge.microsoft.com/addons/detail/eafoicdbiimdcemnegcekkfmfffpmncm"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-en="Install Free on Microsoft Edge"
+            data-zh="前往 Edge 商店免费安装"
+          >
+            Install Free on Microsoft Edge
           </a>
-          <a class="btn btn-secondary" href="./privacy.html" data-en="Read Privacy Policy" data-zh="阅读隐私政策">
-            Read Privacy Policy
+          <a
+            class="btn btn-secondary"
+            href="#pricing"
+            data-en="Chrome Store (In Review) · Pricing"
+            data-zh="Chrome 商店审核中 · 查看买断方案"
+          >
+            Chrome Store (In Review) · Pricing
           </a>
         </div>
       </section>
@@ -216,6 +230,28 @@
               <li data-en="Hyperlink URL column extraction, RegExp filter &amp; deduplication" data-zh="提取超链接 URL 列、正则表达式筛选与一键去重"></li>
               <li data-en="Multi-page append capture &amp; up to 3 personal devices" data-zh="跨分页连续追加合并；支持最多 3 台设备激活 + 14 天退款保障"></li>
             </ul>
+            <div class="price-actions">
+              <a
+                class="btn btn-primary"
+                href="https://www.creem.io/product/prod_5hTH8VLE53vfHFjFN5WX8w"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-en="Buy Global ($14.9)"
+                data-zh="海外买断 ($14.9)"
+              >
+                Buy Global ($14.9)
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="https://www.creem.io/product/prod_5o5JCehRz4NU2cWGnm79aD"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-en="China Promo ($4.99 · Alipay)"
+                data-zh="国内特惠 ($4.99 · 支付宝)"
+              >
+                China Promo ($4.99 · Alipay)
+              </a>
+            </div>
           </div>
         </div>
       </section>
