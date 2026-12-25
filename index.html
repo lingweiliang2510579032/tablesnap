@@ -69,6 +69,27 @@
       }
       .card h3 { margin: 0 0 8px; font-size: 16px; color: #6ee7b7; }
       .card p { margin: 0; color: var(--muted); font-size: 14px; }
+      .pricing-section { margin-top: 52px; }
+      .pricing-heading { text-align: center; margin: 0 0 8px; font-size: 24px; }
+      .pricing-sub { text-align: center; color: var(--muted); margin: 0 0 24px; font-size: 14px; }
+      .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+      .price-card {
+        background: rgba(17, 24, 39, 0.9);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .price-card.featured {
+        border-color: rgba(16, 185, 129, 0.65);
+        box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.2);
+      }
+      .price-title { font-size: 17px; font-weight: 700; margin: 0; }
+      .price-val { font-size: 30px; font-weight: 800; color: #34d399; margin: 0; }
+      .price-val span { font-size: 13px; font-weight: 500; color: var(--muted); }
+      .price-list { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; line-height: 1.8; }
       footer {
         margin-top: 56px;
         border-top: 1px solid var(--border);
@@ -88,7 +109,9 @@
       <header>
         <div class="brand">TableSnap</div>
         <nav class="nav-links">
+          <a href="#pricing" data-en="Pricing" data-zh="价格方案">Pricing</a>
           <a href="./privacy.html" data-en="Privacy Policy" data-zh="隐私政策">Privacy Policy</a>
+          <a href="./terms.html" data-en="Terms" data-zh="服务条款">Terms</a>
           <button id="lang-btn" class="lang-btn" type="button">中文 / EN</button>
         </nav>
       </header>
@@ -153,10 +176,45 @@
         </div>
       </section>
 
+      <section id="pricing" class="pricing-section">
+        <h2 class="pricing-heading" data-en="Simple, Transparent Pricing" data-zh="透明清晰的买断方案">
+          Simple, Transparent Pricing
+        </h2>
+        <p
+          class="pricing-sub"
+          data-en="Start free forever. Upgrade once for unlimited exports — no monthly subscriptions."
+          data-zh="基础功能永久免费；按需一次性买断专业版，绝无按月自动续费。付款后自动下发激活码。"
+        ></p>
+        <div class="pricing-grid">
+          <div class="price-card">
+            <h3 class="price-title" data-en="Free" data-zh="免费版">Free</h3>
+            <p class="price-val">$0 <span data-en="forever" data-zh="永久免费">forever</span></p>
+            <ul class="price-list">
+              <li data-en="Unlimited table &amp; repeating list scans" data-zh="无限次扫描网页表格与商品卡片列表"></li>
+              <li data-en="Smart colspan / rowspan expansion &amp; picker" data-zh="复杂合并表展开与网页点选拾取"></li>
+              <li data-en="Keyword filter, column hide &amp; rename" data-zh="关键词筛选、列显隐与列重命名"></li>
+              <li data-en="Export up to 50 rows (CSV, Markdown, JSON, TSV)" data-zh="单次导出前 50 行（CSV / Markdown / JSON / 复制表格）"></li>
+            </ul>
+          </div>
+          <div class="price-card featured">
+            <h3 class="price-title" data-en="Pro Lifetime" data-zh="终身专业版">Pro Lifetime</h3>
+            <p class="price-val">$14.9 <span data-en="one-time (CN promo $4.99 via Alipay)" data-zh="一次买断（国内特惠 $4.99 支持支付宝）">one-time</span></p>
+            <ul class="price-list">
+              <li data-en="Unlimited rows per export" data-zh="突破 50 行限制，不限行数全量导出"></li>
+              <li data-en="Styled native .xlsx with frozen headers &amp; leading-zero protection" data-zh="带冻结表头与筛选样式的真 .xlsx，保护前导零编号"></li>
+              <li data-en="Hyperlink URL column extraction, RegExp filter &amp; deduplication" data-zh="提取超链接 URL 列、正则表达式筛选与一键去重"></li>
+              <li data-en="Multi-page append capture &amp; up to 3 personal devices" data-zh="跨分页连续追加合并；支持最多 3 台设备激活 + 14 天退款保障"></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <footer>
         <span>© 2026 TableSnap · Local-First Browser Utility</span>
         <span>
           <a href="./privacy.html" data-en="Privacy Policy" data-zh="隐私政策">Privacy Policy</a>
+          &nbsp;·&nbsp;
+          <a href="./terms.html" data-en="Terms of Service" data-zh="服务条款">Terms of Service</a>
           &nbsp;·&nbsp;
           <a href="mailto:death2670286428@gmail.com">death2670286428@gmail.com</a>
         </span>
