@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TableSnap — Web Table &amp; List to Excel / CSV</title>
+    <style>
+      :root {
+        --bg: #0f172a;
+        --card: #111827;
+        --border: #1e293b;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --emerald: #10b981;
+        --emerald-soft: rgba(16, 185, 129, 0.14);
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, -apple-system, sans-serif;
+        background: radial-gradient(circle at top right, #064e3b 0%, var(--bg) 52%);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      .container { max-width: 960px; margin: 0 auto; padding: 36px 20px 64px; }
+      header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+      .brand { font-size: 22px; font-weight: 800; color: #34d399; letter-spacing: -0.02em; }
+      .nav-links { display: flex; gap: 16px; align-items: center; font-size: 14px; }
+      .nav-links a { color: var(--muted); text-decoration: none; }
+      .nav-links a:hover { color: var(--text); }
+      .lang-btn {
+        background: var(--emerald-soft);
+        color: #6ee7b7;
+        border: 1px solid rgba(16, 185, 129, 0.4);
+        padding: 5px 12px;
+        border-radius: 999px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+      .hero { padding: 54px 0 36px; text-align: center; }
+      .pill {
+        display: inline-block;
+        background: var(--emerald-soft);
+        color: #6ee7b7;
+        padding: 4px 14px;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 700;
+      }
+      h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.15; margin: 18px 0 14px; }
+      .lead { color: var(--muted); font-size: 18px; max-width: 660px; margin: 0 auto 28px; }
+      .cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+      .btn {
+        display: inline-block;
+        padding: 12px 22px;
+        border-radius: 10px;
+        text-decoration: none;
+        font-weight: 700;
+        font-size: 15px;
+      }
+      .btn-primary { background: var(--emerald); color: #ffffff; }
+      .btn-secondary { background: var(--card); color: var(--text); border: 1px solid var(--border); }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 36px; }
+      .card {
+        background: rgba(17, 24, 39, 0.85);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 20px;
+      }
+      .card h3 { margin: 0 0 8px; font-size: 16px; color: #6ee7b7; }
+      .card p { margin: 0; color: var(--muted); font-size: 14px; }
+      footer {
+        margin-top: 56px;
+        border-top: 1px solid var(--border);
+        padding-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      footer a { color: #6ee7b7; text-decoration: none; }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="brand">TableSnap</div>
+        <nav class="nav-links">
+          <a href="./privacy.html" data-en="Privacy Policy" data-zh="隐私政策">Privacy Policy</a>
+          <button id="lang-btn" class="lang-btn" type="button">中文 / EN</button>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <span class="pill" data-en="100% Local Browser Processing" data-zh="100% 本地浏览器运行">
+          100% Local Browser Processing
+        </span>
+        <h1
+          data-en="Turn any webpage table or repeating list into clean Excel &amp; CSV"
+          data-zh="把任意网页表格与商品列表，一键变成干净的 Excel 与 CSV"
+        >
+          Turn any webpage table or repeating list into clean Excel &amp; CSV
+        </h1>
+        <p
+          class="lead"
+          data-en="Auto-detects HTML tables (with colspan/rowspan) and repeating card lists. Clean, deduplicate, and export locally with zero cloud uploads."
+          data-zh="智能识别复杂合并单元格表格与非表格重复卡片。支持实时筛选、改列名、去重、翻页追加，数据全程不出你的电脑。"
+        >
+          Auto-detects HTML tables (with colspan/rowspan) and repeating card lists. Clean, deduplicate, and export locally with zero cloud uploads.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#features" data-en="Explore Features" data-zh="查看核心功能">
+            Explore Features
+          </a>
+          <a class="btn btn-secondary" href="./privacy.html" data-en="Read Privacy Policy" data-zh="阅读隐私政策">
+            Read Privacy Policy
+          </a>
+        </div>
+      </section>
+
+      <section id="features" class="grid">
+        <div class="card">
+          <h3 data-en="Complex Tables &amp; Lists" data-zh="表格与列表通吃">Complex Tables &amp; Lists</h3>
+          <p
+            data-en="Expands colspan/rowspan cleanly and turns repeating product or directory cards into structured rows."
+            data-zh="精准展开 colspan/rowspan 合并单元格，也能点选非表格商品列表一键转为规范二维表。"
+          ></p>
+        </div>
+        <div class="card">
+          <h3 data-en="True Excel (.xlsx) &amp; BOM CSV" data-zh="真 .xlsx 与防乱码 CSV">
+            True Excel (.xlsx) &amp; BOM CSV
+          </h3>
+          <p
+            data-en="Generates styled .xlsx files with frozen headers, auto-filters, and leading-zero protection (e.g. 00481)."
+            data-zh="原生生成带冻结表头与自动筛选的 .xlsx 文件，并自动保护前导零编号与长订单号不变科学计数法。"
+          ></p>
+        </div>
+        <div class="card">
+          <h3 data-en="Clean &amp; Multi-Page Merge" data-zh="清洗与翻页合并">Clean &amp; Multi-Page Merge</h3>
+          <p
+            data-en="Filter by keyword/RegExp, hide or rename columns, deduplicate, and append paginated pages into one sheet."
+            data-zh="支持关键词与正则过滤、列显隐与重命名、按行去重，以及跨分页连续追加合并导出。"
+          ></p>
+        </div>
+        <div class="card">
+          <h3 data-en="One-Time Lifetime Pro" data-zh="免费起步 · 买断制">One-Time Lifetime Pro</h3>
+          <p
+            data-en="Free up to 50 rows on every export. Optional $14.9 (¥29.9) one-time lifetime Pro upgrade."
+            data-zh="免费版单次可导出前 50 行；如需不限行数与真 .xlsx 等高级能力，支持一次买断永久使用。"
+          ></p>
+        </div>
+      </section>
+
+      <footer>
+        <span>© 2026 TableSnap · Local-First Browser Utility</span>
+        <span>
+          <a href="./privacy.html" data-en="Privacy Policy" data-zh="隐私政策">Privacy Policy</a>
+        </span>
+      </footer>
+    </div>
+
+    <script>
+      let lang = /^zh/i.test(navigator.language) ? "zh" : "en";
+      function render() {
+        document.querySelectorAll("[data-en]").forEach((el) => {
+          el.textContent = el.getAttribute(lang === "zh" ? "data-zh" : "data-en");
+        });
+      }
+      document.getElementById("lang-btn").addEventListener("click", () => {
+        lang = lang === "zh" ? "en" : "zh";
+        render();
+      });
+      render();
+    </script>
+  </body>
+</html>

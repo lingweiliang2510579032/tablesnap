@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TableSnap Privacy Policy</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", "Microsoft YaHei UI", system-ui, -apple-system, sans-serif;
+        background: #f8fafc;
+        color: #0f172a;
+        line-height: 1.7;
+      }
+      .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+      .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; }
+      a { color: #059669; text-decoration: none; font-weight: 600; }
+      .card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 28px;
+        box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+      }
+      h1 { margin-top: 0; font-size: 26px; }
+      h2 { font-size: 17px; margin-top: 24px; color: #065f46; }
+      button {
+        border: 1px solid #cbd5e1;
+        background: #ffffff;
+        padding: 6px 12px;
+        border-radius: 999px;
+        cursor: pointer;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="top">
+        <a href="./index.html" data-en="← Back to TableSnap" data-zh="← 返回 TableSnap 首页">← Back to TableSnap</a>
+        <button id="lang-btn" type="button">中文 / EN</button>
+      </div>
+
+      <article class="card" id="content-en">
+        <h1>Privacy Policy — TableSnap</h1>
+        <p><strong>Effective Date:</strong> December 25, 2026</p>
+        <p>
+          TableSnap is designed with a strict local-first architecture. Your webpage content and extracted table data belong solely to you.
+        </p>
+
+        <h2>1. Zero Collection of Webpage or Table Data</h2>
+        <p>
+          All table detection, repeating list parsing, filtering, deduplication, and file generation (.xlsx, CSV, Markdown, JSON, TSV) execute 100% locally inside your browser. TableSnap never transmits, uploads, sells, or logs the contents of webpages you visit or data you export.
+        </p>
+
+        <h2>2. Minimal Browser Permissions</h2>
+        <ul>
+          <li><strong>activeTab &amp; scripting:</strong> Used strictly when you click Scan Page or Pick Element to inspect the active tab DOM on your behalf.</li>
+          <li><strong>sidePanel:</strong> Renders the TableSnap extraction workspace alongside your tab.</li>
+          <li><strong>storage:</strong> Saves only your local UI language preference and license activation state on your device.</li>
+          <li><strong>optional_host_permissions:</strong> Requested only if you explicitly click "Authorize This Site" for multi-page capture continuity on a single origin.</li>
+        </ul>
+
+        <h2>3. Analytics &amp; Telemetry</h2>
+        <p>TableSnap contains zero third-party analytics SDKs, zero tracking pixels, and zero ad networks.</p>
+
+        <h2>4. Pro License Verification</h2>
+        <p>
+          Offline license keys (<code>TSNP-...</code>) are verified mathematically inside your browser using an embedded ECDSA P-256 public key with zero network requests. If you choose to activate an online license key purchased via Creem, only the license key string and an anonymous browser instance label are sent to our license verification endpoint strictly to confirm license validity.
+        </p>
+
+        <h2>5. Contact</h2>
+        <p>If you have questions about privacy, contact us via the support email listed on the Chrome Web Store / Microsoft Edge Add-ons listing page.</p>
+      </article>
+
+      <article class="card" id="content-zh" style="display: none">
+        <h1>隐私政策 — TableSnap</h1>
+        <p><strong>生效日期：</strong>2026 年 12 月 25 日</p>
+        <p>
+          TableSnap 采用纯粹的本地优先架构。你在网页上提取、清洗和导出的所有数据仅存在于你自己的浏览器中。
+        </p>
+
+        <h2>1. 绝不收集网页内容或导出数据</h2>
+        <p>
+          所有表格识别、重复列表解析、筛选、去重以及 Excel（.xlsx）/ CSV / Markdown / JSON 文件生成均 100% 在你的本地浏览器内存中完成。TableSnap 不会将你访问的网页内容或提取的表格数据上传至任何外部服务器，也不作任何采集、出售或日志留存。
+        </p>
+
+        <h2>2. 最小必要权限说明</h2>
+        <ul>
+          <li><strong>activeTab 与 scripting：</strong>仅在你主动点击「扫描当前页」或「网页点选拾取」时，临时读取当前标签页的 DOM 结构。</li>
+          <li><strong>sidePanel：</strong>用于在浏览器侧边栏展示 TableSnap 操作面板。</li>
+          <li><strong>storage：</strong>仅在本地保存你的界面语言偏好（中文/英文）和专业版激活状态。</li>
+          <li><strong>optional_host_permissions：</strong>仅当你使用「多页连续采集」并主动点击「仅授权当前网站」时，才按单一域名申请临时权限。</li>
+        </ul>
+
+        <h2>3. 统计与追踪</h2>
+        <p>本扩展不包含任何第三方统计分析 SDK、追踪代码或广告组件。</p>
+
+        <h2>4. 专业版激活验证</h2>
+        <p>
+          以 <code>TSNP-</code> 开头的卡密使用内置公钥在本地通过密码学签名校验，全程不发起网络请求。若你使用海外平台发放的在线激活码，扩展仅在点击「激活」或定期复核时向授权验证接口发送激活码本身与匿名设备标识，用于核对授权有效性。
+        </p>
+
+        <h2>5. 联系我们</h2>
+        <p>如有隐私相关疑问，可通过扩展商店页面公示的支持邮箱与我们联系。</p>
+      </article>
+    </div>
+
+    <script>
+      let lang = /^zh/i.test(navigator.language) ? "zh" : "en";
+      function sync() {
+        document.getElementById("content-en").style.display = lang === "en" ? "block" : "none";
+        document.getElementById("content-zh").style.display = lang === "zh" ? "block" : "none";
+        document.querySelectorAll("[data-en]").forEach((el) => {
+          el.textContent = el.getAttribute(lang === "zh" ? "data-zh" : "data-en");
+        });
+      }
+      document.getElementById("lang-btn").addEventListener("click", () => {
+        lang = lang === "zh" ? "en" : "zh";
+        sync();
+      });
+      sync();
+    </script>
+  </body>
+</html>
